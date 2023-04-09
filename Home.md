@@ -1,1 +1,1 @@
-hi
+Welcome to Pulse Wiki
